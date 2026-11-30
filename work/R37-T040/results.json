@@ -1,0 +1,24 @@
+[
+  {
+    "id": "training-data-tampering",
+    "missing_fields": [],
+    "review_reasons": [],
+    "status": "PASS"
+  },
+  {
+    "id": "test-set-leakage",
+    "missing_fields": [
+      "asset"
+    ],
+    "review_reasons": [],
+    "status": "FAIL"
+  },
+  {
+    "id": "unsafe-prediction-input",
+    "missing_fields": [],
+    "review_reasons": [
+      "control tags do not match the named threat"
+    ],
+    "status": "REVIEW"
+  }
+]

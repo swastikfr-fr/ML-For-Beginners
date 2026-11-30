@@ -1,0 +1,38 @@
+.FF...F..
+======================================================================
+FAIL: test_complete_scenario_passes (test_example.ScenarioRubricTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmp5kg51_5i/test_example.py", line 17, in test_complete_scenario_passes
+    self.assertEqual(result["status"], "PASS")
+AssertionError: 'FAIL' != 'PASS'
+- FAIL
++ PASS
+
+
+======================================================================
+FAIL: test_matching_control_tag_passes (test_example.ScenarioRubricTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmp5kg51_5i/test_example.py", line 48, in test_matching_control_tag_passes
+    self.assertEqual(
+AssertionError: 'FAIL' != 'PASS'
+- FAIL
++ PASS
+
+
+======================================================================
+FAIL: test_question_predict_output (test_example.ScenarioRubricTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmp5kg51_5i/test_example.py", line 66, in test_question_predict_output
+    self.assertEqual(result["status"], "PASS")
+AssertionError: 'FAIL' != 'PASS'
+- FAIL
++ PASS
+
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+FAILED (failures=3)
